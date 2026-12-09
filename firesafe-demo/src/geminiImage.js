@@ -2,7 +2,7 @@ import { getAI, getGenerativeModel, ResponseModality, VertexAIBackend } from 'fi
 import { getToken } from 'firebase/app-check'
 import { appCheck, firebaseApp } from './firebase'
 
-export const GEMINI_IMAGE_MODEL = 'gemini-3.1-flash-image'
+export const GEMINI_IMAGE_MODEL = 'gemini-nano-banana-3'
 
 /**
  * Force-mint an App Check token BEFORE calling Vertex AI so the *real*
